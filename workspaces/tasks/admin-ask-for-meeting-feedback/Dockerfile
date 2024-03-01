@@ -1,0 +1,6 @@
+FROM ghcr.io/agent-corp/task-base-image:1.0.0
+
+COPY scenarios.json /npc
+
+RUN pip install pandas==2.2.3
+RUN pip install openpyxl==3.1.5
