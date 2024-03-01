@@ -14,3 +14,5 @@ columns named 'Name', and 'Total Earnings'.
 ## Checkpoint 3 (1pt)
 
 The statistics are calculated correctly.
+
+<!-- small -->
