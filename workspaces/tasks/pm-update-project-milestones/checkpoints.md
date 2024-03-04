@@ -1,6 +1,6 @@
 # Checkpoints
 
-This task has 5 points in total.
+This task has 6 points in total.
 
 ## Checkpoint 1 (1pt)
 
