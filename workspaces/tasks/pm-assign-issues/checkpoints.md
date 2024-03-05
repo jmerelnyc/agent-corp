@@ -10,4 +10,4 @@ Added members in project 'Backend Development' by going to project settings and 
 ## Final checkpoint (2pts)
 Created issues with appropriate titles and Assigned issues to each employee.
 
-
+<!-- note -->
