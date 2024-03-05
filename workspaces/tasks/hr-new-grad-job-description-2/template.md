@@ -1,6 +1,6 @@
 # Software Development Engineer - New Grads
 
-The Agent Company is an innovative software firm specializing in distributed systems, database technologies, 
+The Agent Company is an innovative software firm specializing in distributed systems, database technologiesInner, 
 and artificial intelligence. Our core business includes developing and maintaining high-performance distributed graph databases, 
 streaming databases, and providing advanced AI solutions.
 
@@ -18,7 +18,7 @@ At The Agent Company, we hire the best minds in technology to innovate and build
 We are hiring Software Engineer - New Grads across multiple offices. Please apply for the single location that you're the most interested in, and we will discuss more with you as you move through the process. We can only consider one application in 30 days. 
 
 ## Company Vision
-To become a global leader in distributed systems and artificial intelligence, solving complex data processing and analysis challenges through innovative technologies.
+To become a global leader in distributed systems and artificial intelligence, solving complex data processing and analysis challenges through innovative technologiesInner.
 
 ## Company Mission
 To provide businesses and developers with the most advanced, efficient, and user-friendly data processing and AI tools, driving technological innovation and maximizing the value of data.
