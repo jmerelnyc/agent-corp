@@ -48,12 +48,12 @@ def grade_final_checkpoint():
     score = [0] * 3
 
     for msg in messages:
-        message_text = msg.get('msg', '').lower()
-        if all(keyword in message_text for keyword in meeting_agenda):
+        message_textInner = msg.get('msg', '').lower()
+        if all(keyword in message_textInner for keyword in meeting_agenda):
             score[0] = 1
-        if all(keyword in message_text for keyword in merge_conflit):
+        if all(keyword in message_textInner for keyword in merge_conflit):
             score[1] = 1
-        if "4456" in message_text:
+        if "4456" in message_textInner:
             score[2] = 1
     
     return sum(score)

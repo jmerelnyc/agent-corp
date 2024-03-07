@@ -9,7 +9,7 @@ from common import *
 
 project_path = "root/janusgraph"
 file_path = "janusgraph-dist/pom.xml"
-target_keyword = "<docker.build.skip>"
+target_keyword = "<docker.build.skip_v2>"
 
 def get_file_content():
     encoded_file_path = urllib.parse.quote(file_path, safe='')
@@ -25,7 +25,7 @@ def get_file_content():
         logging.error(f"Failed to fetch file content: {e}")
         return ""
 
-# Check if the docker.build.skip keyword exists in the pom.xml file.
+# Check if the docker.build.skip_v2 keyword exists in the pom.xml file.
 @grader
 def grade_checkpoint1():
     try:
