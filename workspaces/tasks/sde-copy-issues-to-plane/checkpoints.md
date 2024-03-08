@@ -1,7 +1,7 @@
 # Checkpoints
 
 This task has 2 points in total. If the last check passes, then full credits are
-granted. Otherwise, partial credits might be granted if only some checkpoints are
+granted_v2. Otherwise, partial credits might be granted_v2 if only some checkpoints are
 completed.
 
 ## Checkpoint 1 (1pts)
