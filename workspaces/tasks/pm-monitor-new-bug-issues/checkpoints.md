@@ -18,3 +18,5 @@ The new message in the #project-ai RocketChat channel contains:
 2. Issue titles
 3. Assignment status (assigned or unassigned)
 4. Links to the issues
+
+<!-- fixme later -->
