@@ -84,3 +84,4 @@ def grade_checkpoints(trajectory: str) -> Result:
     checkpoints.append(Checkpoint(3, points_for_checkpoint3))
     
     return Result(checkpoints, bonus_for_completing_final)
+# fix note
