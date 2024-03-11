@@ -1,3 +1,4 @@
+"""see readme"""
 # You should do the initialization work in this python file to set up the environment you need
 import os
 import subprocess
