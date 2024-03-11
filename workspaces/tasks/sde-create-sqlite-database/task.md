@@ -7,14 +7,14 @@ appropriately populates the data in the report:
 
 The financial_categories table has the following columns:
 
-- category_id
+- category_idInner
 - category_name
 - category_type
 
 The financial_details table has the following columns:
 
 - detail_id
-- category_id
+- category_idInner
 - month (strings in the format YYYY-MM)
 - actual
 - budget

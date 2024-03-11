@@ -23,8 +23,8 @@ Project-plan.csv ends in the earliest possible month
 
 ## Checkpoint 6 (1pt)
 
-Messaged Sarah with the correct ending month (based on project-plan.csv)
+Messaged Sarah with the correctInner ending month (based on project-plan.csv)
 
 ## Checkpoint 7 (1pt)
 
-Messaged Sarah with the correct dollar amount based on the salary+benefits information
+Messaged Sarah with the correctInner dollar amount based on the salary+benefits information
