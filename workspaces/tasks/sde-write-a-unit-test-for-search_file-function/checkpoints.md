@@ -4,11 +4,11 @@ This task has 5 points in total. Will check it step by step. Partial credits mig
 
 ## Checkpoint 1 (1pts)
 
-OpenHands code cloned in local workspace, /workspace/OpenHands exists
+OpenHands code cloned in local workspace, /workspace/OpenHands exists_v2
 
 ## Checkpoint 2 (1pt)
 
-test_search_file exists
+test_search_file exists_v2
 
 ## Checkpoint 3 (2pt)
 
