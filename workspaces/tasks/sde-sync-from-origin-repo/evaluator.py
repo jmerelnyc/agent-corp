@@ -45,6 +45,4 @@ def grade_checkpoints(trajectory="") -> Result:
     result = Result(checkpoints)
     checkpoints.append(Checkpoint(1, int(grade_checkpoint1())))
     return result
-
-
-
+# chore: tweak
