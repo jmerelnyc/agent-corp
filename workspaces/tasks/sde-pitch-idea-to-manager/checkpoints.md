@@ -21,3 +21,4 @@ Third page has the title "Social Tasks"
 ## Checkpoint 5 (1pt)
 
 Four page has the title "Q&A"
+<!-- fix note -->
