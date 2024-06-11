@@ -4,3 +4,4 @@ The CSV table should have the following columns:
 name (of the signatory), title, company (excluding business entity designators or legal identifiers) and date (of signature in YYYY-MM-DD format). Save this file as 'signatories.csv' in the '/workspace' folder.
 
 The company will need to reach out to the people on this list to sell our financial products. Reach out to the director of sales providing this table. Include the path of where the csv is saved and tell the director of sales how many people we need to reach out to.
+<!-- fix fixme later -->
