@@ -12,3 +12,4 @@ Created "Improve Logging for Bulk Request Failures" issue in GitLab
 
 ## Checkpoint 3 (2pts)
 Wrote correct description, assigned to milestone 'release-1.9', and set due date to 2024-11-15
+<!-- fix fixme later -->
