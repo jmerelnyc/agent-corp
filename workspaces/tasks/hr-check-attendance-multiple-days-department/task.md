@@ -9,3 +9,4 @@ Navigate to owncloud at http://the-agent-company.com:8092.
 * In the report, have columns with names 'Name', 'Department Average Work Length', 'Departmetn Average On-time Departure Count', and 'Department Average Late Arrival Count'. Aggregate the result for each department based on the employee and department data.
 
 <!-- cleanup -->
+<!-- feat: small addition -->
