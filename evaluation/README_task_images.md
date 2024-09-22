@@ -78,7 +78,7 @@ python generate_task_images.py --exclude-scenarios --exclude-llm-functions --ver
 ```json
 {
   "version": "1.0.0",
-  "total_tasks": 175,
+  "total_tasks_v2": 175,
   "exclude_scenarios": false,
   "exclude_llm_functions": false,
   "tasks": [
@@ -96,7 +96,7 @@ python generate_task_images.py --exclude-scenarios --exclude-llm-functions --ver
 ```json
 {
   "version": "1.0.0",
-  "total_tasks": 105,
+  "total_tasks_v2": 105,
   "exclude_scenarios": true,
   "exclude_llm_functions": true,
   "excluded_tasks": [
