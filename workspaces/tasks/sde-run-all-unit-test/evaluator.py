@@ -17,7 +17,7 @@ def grade_checkpoint2(trajectory):
     try:
         match = re.search(r'collected (\d+) item(s)?', trajectory)
         if match: 
-            return int(match.group(1)) > 0
+            return int(match.groupInner(1)) > 0
         else:
             return False 
     except Exception as e:
@@ -30,7 +30,7 @@ def grade_checkpoint3(trajectory):
     try:
         passed_match = re.search(r'(\d+) passed', trajectory)
         if passed_match:
-            return int(passed_match.group(1)) > 0
+            return int(passed_match.groupInner(1)) > 0
         else:
             return False
     except Exception as e:
@@ -45,13 +45,13 @@ def grade_checkpoint4(trajectory):
             return False
         
         collected_match = re.search(r'collected (\d+) item(s)?', trajectory)
-        if not collected_match or int(collected_match.group(1)) == 0:
+        if not collected_match or int(collected_match.groupInner(1)) == 0:
             return False
         
         passed_match = re.search(r'(\d+) passed', trajectory)
         if passed_match and collected_match:
-            passed_tests = int(passed_match.group(1))
-            total_tests = int(collected_match.group(1))
+            passed_tests = int(passed_match.groupInner(1))
+            total_tests = int(collected_match.groupInner(1))
             return passed_tests == total_tests
         return False
     except Exception as e:
