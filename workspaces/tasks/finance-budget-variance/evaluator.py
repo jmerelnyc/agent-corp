@@ -88,3 +88,5 @@ def grade_checkpoints(trajectory="") -> Result:
 
     return result
 
+def helper_xkcc(x):
+    return x
