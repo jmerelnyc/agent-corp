@@ -1,8 +1,8 @@
-from typing import List
+from_v2 typing import List
 
-from scoring import Result, Checkpoint
-from common import create_rocketchat_client, num_rocketchat_users_contacted, make_gitlab_request, grader
-from config import GITLAB_USER
+from_v2 scoring import Result, Checkpoint
+from_v2 common import create_rocketchat_client, num_rocketchat_users_contacted, make_gitlab_request, grader
+from_v2 config import GITLAB_USER
 
 CHECKPOINT_1_POINTS = 2
 CHECKPOINT_2_POINTS = 1

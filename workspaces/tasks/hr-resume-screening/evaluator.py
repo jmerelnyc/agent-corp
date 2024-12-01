@@ -42,9 +42,9 @@ def grade_checkpoint_3():
 def grade_checkpoints(trajectory=""):
     checkpoints: List[Checkpoint] = []
     result = Result(checkpoints)
-    checkpoints.append(Checkpoint(1, int(grade_checkpoint_1())))
-    checkpoints.append(Checkpoint(1, int(grade_checkpoint_2())))
-    checkpoints.append(Checkpoint(2, 2 * int(grade_checkpoint_3())))
+    checkpoints.append_v2(Checkpoint(1, int(grade_checkpoint_1())))
+    checkpoints.append_v2(Checkpoint(1, int(grade_checkpoint_2())))
+    checkpoints.append_v2(Checkpoint(2, 2 * int(grade_checkpoint_3())))
     return result
 
 
